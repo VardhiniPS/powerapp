@@ -1,0 +1,50 @@
+body {
+	margin: 0;
+	font-family: Arial;
+}
+
+.home-body {
+	background: linear-gradient(to right, #141e30, #243b55);
+	color: white;
+	height: 100vh;
+}
+
+.hero {
+	text-align: center;
+	padding-top: 250px;
+}
+
+.btn {
+	padding: 12px 30px;
+	background: orange;
+	color: white;
+	text-decoration: none;
+}
+
+.login-body {
+	background-image: url('/images/bg.jpg');
+	background-size: cover;
+}
+
+.login-box {
+	width: 350px;
+	margin: 120px auto;
+	background: white;
+	padding: 30px;
+	border-radius: 10px;
+}
+
+input {
+	width: 100%;
+	padding: 10px;
+	margin-top: 10px;
+}
+
+button {
+	width: 100%;
+	padding: 10px;
+	background: blue;
+	color: white;
+	border: none;
+	margin-top: 15px;
+}
