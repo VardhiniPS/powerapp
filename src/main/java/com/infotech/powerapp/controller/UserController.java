@@ -14,6 +14,8 @@ import java.io.File;
 import java.io.IOException;
 import java.time.LocalDate;
 
+@Controller
+@RequestMapping("/user")
 public class UserController {
 	@Autowired
 	private MeterReadingRepository repository;
