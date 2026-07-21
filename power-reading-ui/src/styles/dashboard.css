@@ -1,0 +1,163 @@
+.dashboard {
+	padding: 25px;
+}
+
+.dashboard-body {
+	display: flex;
+	min-height: calc(100vh - 70px);
+	/*background-image: url("../assets/images/website-bg.jpg");*/
+}
+
+.hero-section {
+	height: 260px;
+	border-radius: 20px;
+	background-image: url("../assets/images/electricity-banner.jpg");
+	background-size: cover;
+	background-position: center;
+	overflow: hidden;
+	margin-bottom: 30px;
+}
+.hero-overlay {
+	height: 100%;
+	background: rgba(0, 0, 0, .55);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding-left: 50px;
+	color: white;
+}
+.hero-overlay h1 {
+	font-size: 42px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+.hero-overlay p {
+	font-size: 18px;
+	max-width: 500px;
+}
+.stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 20px;
+	margin-bottom: 35px;
+}
+.dashboard-card {
+	background: white;
+	padding: 30px;
+	border-radius: 15px;
+	text-align: center;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, .12);
+	transition: .3s;
+}
+.dashboard-card:hover {
+	transform: translateY(-8px);
+}
+.dashboard-card h3 {
+	font-size: 40px;
+	margin-bottom: 10px;
+}
+.dashboard-card h2 {
+	font-size: 32px;
+	font-weight: bold;
+}
+.dashboard-sections {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 25px;
+}
+
+.dashboard-wrapper {
+	min-height: 100vh;
+	background: #f4f6f9;
+}
+
+.sidebar {
+	width: 250px;
+	background: #ffffff;
+	border-right: 1px solid #e5e5e5;
+	box-shadow: 2px 0 10px rgba(0, 0, 0, .08);
+	padding: 20px 0;
+	flex-shrink: 0;
+}
+
+.sidebar ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.sidebar li {
+	margin: 0;
+}
+
+.sidebar a {
+	display: block;
+	padding: 14px 25px;
+	color: #333;
+	text-decoration: none;
+	font-size: 16px;
+	transition: .3s;
+}
+
+.sidebar a:hover {
+	/*background: #0d6efd;*/
+	background: black;
+	color: #fff;
+}
+.content-area {
+	flex: 1;
+	padding: 25px;
+	overflow: auto;
+}
+
+
+.section-card {
+	background: white;
+	padding: 25px;
+	border-radius: 15px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, .12);
+}
+.charts-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+	gap:25px;
+	margin-top:30px;
+}
+.chart-card {
+	background:white;
+	padding:25px;
+	border-radius:15px;
+	box-shadow: 0 5px 15px rgba(0,0,0,.12);
+}
+.chart-card h3 {
+	text-align:center;
+	margin-bottom:20px;
+	font-size:22px;
+	color:#333;
+}
+
+@media(max-width:768px){
+	.charts-container{
+		grid-template-columns:1fr;
+	}
+}
+
+@media(max-width:992px) {
+	.dashboard-sections {
+		grid-template-columns: 1fr;
+	}
+	.hero-overlay {
+		padding: 30px;
+	}
+	.hero-overlay h1 {
+		font-size: 32px;
+	}
+}
+@media(max-width:768px) {
+	.hero-section {
+		height: 200px;
+	}
+	.stats-grid {
+		grid-template-columns: 1fr;
+	}
+}

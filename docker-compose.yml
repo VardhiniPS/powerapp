@@ -1,0 +1,51 @@
+version: "3.8"
+
+
+services:
+
+
+ mysql:
+
+  image: mysql:8
+
+  container_name: power-mysql
+
+  environment:
+
+   MYSQL_DATABASE: powerdb
+
+   MYSQL_ROOT_PASSWORD: root
+
+
+  ports:
+
+   - "3306:3306"
+
+
+
+ backend:
+
+  build: .
+
+  container_name: power-backend
+
+
+  depends_on:
+
+   - mysql
+
+
+  ports:
+
+   - "8080:8080"
+
+
+  environment:
+
+   DATABASE_URL: jdbc:mysql://mysql:3306/powerdb
+
+   DATABASE_USERNAME: root
+
+   DATABASE_PASSWORD: root
+
+   JWT_SECRET: powersecret

@@ -1,0 +1,85 @@
+.home {
+	min-height: 100vh;
+}
+.hero {
+	height: 600px;
+	padding-top:80px;
+	background-image: url("../assets/images/electricity-banner.jpg");
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	align-items: center;
+}
+.hero-content {
+	margin-left: 80px;
+	color: white;
+	background: rgba(0, 0, 0, .55);
+	padding: 50px;
+	border-radius: 20px;
+	max-width: 600px;
+}
+.hero-content h1 {
+	font-size: 52px;
+	margin-bottom: 20px;
+}
+.hero-content p {
+	font-size: 22px;
+	line-height: 1.6;
+}
+.home-btn {
+	display: inline-block;
+	margin-top: 25px;
+	padding: 15px 35px;
+	background: #0d6efd;
+	color: white;
+	text-decoration: none;
+	border-radius: 30px;
+	font-size: 18px;
+}
+.home-btn:hover {
+	background: #084298;
+}
+.features {
+	padding: 60px;
+	text-align: center;
+}
+.features h2 {
+	font-size: 36px;
+}
+.feature-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 30px;
+	margin-top: 40px;
+}
+.feature-card {
+	background: white;
+	padding: 35px;
+	border-radius: 20px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, .15);
+}
+.feature-card h3 {
+	font-size: 24px;
+}
+.about {
+	background: #f4f6f9;
+	padding: 60px;
+	text-align: center;
+}
+.about h2 {
+	font-size: 36px;
+}
+footer {
+	background: #111;
+	color: white;
+	padding: 25px;
+	text-align: center;
+}
+@media(max-width:768px) {
+	.hero-content {
+		margin: 20px;
+	}
+	.hero-content h1 {
+		font-size: 35px;
+	}
+}
