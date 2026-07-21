@@ -1,0 +1,28 @@
+.payment-box {
+	background: white;
+	padding: 40px;
+	border-radius: 15px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, .15);
+}
+.payment-method button {
+	display: block;
+	width: 100%;
+	margin: 15px 0;
+	padding: 15px;
+	border: none;
+	border-radius: 10px;
+	background: #f1f5ff;
+}
+.payment-card {
+	background: white;
+	padding: 25px;
+	margin-bottom: 20px;
+	border-radius: 15px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+}
+.success {
+	background: #198754;
+	color: white;
+	padding: 7px 15px;
+	border-radius: 20px;
+}

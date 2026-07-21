@@ -1,0 +1,58 @@
+.table-container {
+	background: white;
+	padding: 25px;
+	border-radius: 15px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+}
+
+.consumption {
+	background: #0066cc;
+	color: white;
+	padding: 5px 12px;
+	border-radius: 15px;
+}
+
+.reading-card {
+	background: white;
+	padding: 25px;
+	margin-bottom: 20px;
+	border-radius: 15px;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+}
+
+/*.upload-reading-container{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}*/
+.upload-form {
+	margin-top: 25px;
+}
+
+.upload-reading-container {
+	width: 500px;
+	margin: 40px auto;
+	padding: 30px;
+	background: white;
+	border-radius: 10px;
+	box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+.upload-reading-container h2 {
+	text-align: center;
+	margin-bottom: 25px;
+}
+.upload-form label {
+	font-weight: 600;
+	margin-bottom: 5px;
+}
+.upload-form button {
+	width: 100%;
+	margin-top: 15px;
+}
+.alert p {
+	font-size: 16px;
+	margin: 8px 0;
+}
